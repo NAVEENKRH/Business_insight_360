@@ -6,6 +6,10 @@ AtliQ Hardware, a leading technology manufacturer, needed deeper business insigh
 ## 📊 Live Dashboard
  [ Dashboard
 ](https://app.powerbi.com/links/K1zlEAqcfp?ctid=c6e549b3-5f45-4032-aae9-d4244dc5b2c4&pbi_source=linkShare)
+
+
+<img width="1389" height="783" alt="image" src="https://github.com/user-attachments/assets/0131e5f0-1694-439d-9956-38244bf21a90" />
+
 ## 🌟 Project Highlights
 
 - 🏠 **Home Page:** Central navigation hub for seamless access to all analytical views and essential KPIs.
